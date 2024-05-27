@@ -1,10 +1,8 @@
 ## Get Token ?
 
-<strong>
-1- You should create a Discord user for the bot.
-2- Log in from your browser.
-3- Open browser devtools and run the code (Discord Console - [Ctrl + Shift + I]).
-</strong>
+## 1. You should create a Discord user for the bot.
+## 2. Log in from your browser.
+## 3. Open browser devtools and run the code (Discord Console - [Ctrl + Shift + I]).
 
 ```js
 window.webpackChunkdiscord_app.push([
